@@ -1,0 +1,32 @@
+R_DEF: Internal format may change without notice
+local
+drawable art1
+drawable art2
+drawable art3
+drawable ic_launcher
+drawable place_0
+drawable place_1
+drawable place_10
+drawable place_11
+drawable place_12
+drawable place_13
+drawable place_14
+drawable place_2
+drawable place_3
+drawable place_4
+drawable place_5
+drawable place_6
+drawable place_7
+drawable place_8
+drawable place_9
+raw places
+string app_name
+string art1
+string art2
+string art3
+string artist
+string date_unknown
+string next
+string position
+string previous
+style Theme.Lab5

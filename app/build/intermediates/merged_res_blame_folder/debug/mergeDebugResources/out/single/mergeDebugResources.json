@@ -1,0 +1,86 @@
+[
+    {
+        "merged": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-debug-55:/drawable_place_12.jpg.flat",
+        "source": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-main-57:/drawable/place_12.jpg"
+    },
+    {
+        "merged": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-debug-55:/drawable_place_2.jpg.flat",
+        "source": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-main-57:/drawable/place_2.jpg"
+    },
+    {
+        "merged": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-debug-55:/drawable_ic_launcher.xml.flat",
+        "source": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-main-57:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-debug-55:/drawable-nodpi_art2.jpg.flat",
+        "source": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-main-57:/drawable-nodpi/art2.jpg"
+    },
+    {
+        "merged": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-debug-55:/drawable_place_3.jpg.flat",
+        "source": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-main-57:/drawable/place_3.jpg"
+    },
+    {
+        "merged": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-debug-55:/drawable_place_11.jpg.flat",
+        "source": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-main-57:/drawable/place_11.jpg"
+    },
+    {
+        "merged": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-debug-55:/drawable_place_1.jpg.flat",
+        "source": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-main-57:/drawable/place_1.jpg"
+    },
+    {
+        "merged": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-debug-55:/drawable-nodpi_art1.jpg.flat",
+        "source": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-main-57:/drawable-nodpi/art1.jpg"
+    },
+    {
+        "merged": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-debug-55:/drawable_place_9.jpg.flat",
+        "source": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-main-57:/drawable/place_9.jpg"
+    },
+    {
+        "merged": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-debug-55:/drawable_place_14.jpg.flat",
+        "source": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-main-57:/drawable/place_14.jpg"
+    },
+    {
+        "merged": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-debug-55:/drawable_place_10.jpg.flat",
+        "source": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-main-57:/drawable/place_10.jpg"
+    },
+    {
+        "merged": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-debug-55:/drawable_place_4.jpg.flat",
+        "source": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-main-57:/drawable/place_4.jpg"
+    },
+    {
+        "merged": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-debug-55:/raw_places.json.flat",
+        "source": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-main-57:/raw/places.json"
+    },
+    {
+        "merged": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-debug-55:/drawable_place_0.jpg.flat",
+        "source": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-main-57:/drawable/place_0.jpg"
+    },
+    {
+        "merged": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-debug-55:/drawable-nodpi_art3.jpg.flat",
+        "source": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-main-57:/drawable-nodpi/art3.jpg"
+    },
+    {
+        "merged": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-debug-55:/drawable_place_5.jpg.flat",
+        "source": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-main-57:/drawable/place_5.jpg"
+    },
+    {
+        "merged": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-debug-55:/drawable_place_6.jpg.flat",
+        "source": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-main-57:/drawable/place_6.jpg"
+    },
+    {
+        "merged": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-debug-55:/drawable_place_7.jpg.flat",
+        "source": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-main-57:/drawable/place_7.jpg"
+    },
+    {
+        "merged": "ru.kemsu.mobile.lab7.city.app-debug-55:/raw_places.json.flat",
+        "source": "ru.kemsu.mobile.lab7.city.app-main-57:/raw/places.json"
+    },
+    {
+        "merged": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-debug-55:/drawable_place_13.jpg.flat",
+        "source": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-main-57:/drawable/place_13.jpg"
+    },
+    {
+        "merged": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-debug-55:/drawable_place_8.jpg.flat",
+        "source": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.mobile.lab7.city.app-main-57:/drawable/place_8.jpg"
+    }
+]

@@ -1,0 +1,107 @@
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/build.gradle.kts:23: Warning: A newer version of androidx.navigation:navigation-compose than 2.8.5 is available: 2.10.2 [GradleDependency]
+    implementation("androidx.navigation:navigation-compose:2.8.5")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/build.gradle.kts:26: Warning: A newer version of androidx.navigation:navigation-testing than 2.8.5 is available: 2.10.2 [GradleDependency]
+    androidTestImplementation("androidx.navigation:navigation-testing:2.8.5")
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/build.gradle.kts:28: Warning: A newer version of androidx.compose:compose-bom than 2024.09.00 is available: 2026.12.00 [GradleDependency]
+    implementation(platform("androidx.compose:compose-bom:2024.09.00"))
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/build.gradle.kts:29: Warning: A newer version of androidx.activity:activity-compose than 1.8.2 is available: 1.13.0 [GradleDependency]
+    implementation("androidx.activity:activity-compose:1.8.2")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/build.gradle.kts:35: Warning: A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.8.7 is available: 2.11.1 [GradleDependency]
+    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/build.gradle.kts:36: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.8.7 is available: 2.11.1 [GradleDependency]
+    implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/build.gradle.kts:39: Warning: A newer version of androidx.compose:compose-bom than 2024.09.00 is available: 2026.12.00 [GradleDependency]
+    androidTestImplementation(platform("androidx.compose:compose-bom:2024.09.00"))
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/drawable-nodpi/art1.jpg: Warning: The resource R.drawable.art1 appears to be unused [UnusedResources]
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/drawable-nodpi/art2.jpg: Warning: The resource R.drawable.art2 appears to be unused [UnusedResources]
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/drawable-nodpi/art3.jpg: Warning: The resource R.drawable.art3 appears to be unused [UnusedResources]
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/drawable/ic_launcher.xml:1: Warning: The resource R.drawable.ic_launcher appears to be unused [UnusedResources]
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="48dp" android:height="48dp" android:viewportWidth="48" android:viewportHeight="48">
+^
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/raw/places.json: Warning: The resource R.raw.places appears to be unused [UnusedResources]
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/values/strings.xml:2: Warning: The resource R.string.app_name appears to be unused [UnusedResources]
+    <string name="app_name">Art Space</string>
+            ~~~~~~~~~~~~~~~
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/values/strings.xml:3: Warning: The resource R.string.previous appears to be unused [UnusedResources]
+    <string name="previous">Previous</string>
+            ~~~~~~~~~~~~~~~
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/values/strings.xml:4: Warning: The resource R.string.next appears to be unused [UnusedResources]
+    <string name="next">Next</string>
+            ~~~~~~~~~~~
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/values/strings.xml:5: Warning: The resource R.string.art1 appears to be unused [UnusedResources]
+    <string name="art1">Sunset on the beach</string>
+            ~~~~~~~~~~~
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/values/strings.xml:6: Warning: The resource R.string.art2 appears to be unused [UnusedResources]
+    <string name="art2">A quiet lake</string>
+            ~~~~~~~~~~~
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/values/strings.xml:7: Warning: The resource R.string.art3 appears to be unused [UnusedResources]
+    <string name="art3">Dawn over the water</string>
+            ~~~~~~~~~~~
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/values/strings.xml:8: Warning: The resource R.string.artist appears to be unused [UnusedResources]
+    <string name="artist">Romain Guy</string>
+            ~~~~~~~~~~~~~
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/values/strings.xml:9: Warning: The resource R.string.date_unknown appears to be unused [UnusedResources]
+    <string name="date_unknown">Year not specified</string>
+            ~~~~~~~~~~~~~~~~~~~
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/values/strings.xml:10: Warning: The resource R.string.position appears to be unused [UnusedResources]
+    <string name="position">%1$d / %2$d</string>
+            ~~~~~~~~~~~~~~~
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/values/themes.xml:2: Warning: The resource R.style.Theme_Lab5 appears to be unused [UnusedResources]
+    <style name="Theme.Lab5" parent="android:style/Theme.Material.Light.NoActionBar">
+           ~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UnusedResources":
+   Unused resources make applications larger and slow down builds.
+
+
+   The unused resource check can ignore tests. If you want to include
+   resources that are only referenced from tests, consider packaging them in a
+   test source set instead.
+
+   You can include test sources in the unused resource check by setting the
+   system property lint.unused-resources.include-tests =true, and to exclude
+   them (usually for performance reasons), use
+   lint.unused-resources.exclude-tests =true.
+   ,
+
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/drawable/place_0.jpg: Warning: Found bitmap drawable res/drawable/place_0.jpg in densityless folder [IconLocation]
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/drawable/place_1.jpg: Warning: Found bitmap drawable res/drawable/place_1.jpg in densityless folder [IconLocation]
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/drawable/place_10.jpg: Warning: Found bitmap drawable res/drawable/place_10.jpg in densityless folder [IconLocation]
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/drawable/place_11.jpg: Warning: Found bitmap drawable res/drawable/place_11.jpg in densityless folder [IconLocation]
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/drawable/place_12.jpg: Warning: Found bitmap drawable res/drawable/place_12.jpg in densityless folder [IconLocation]
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/drawable/place_13.jpg: Warning: Found bitmap drawable res/drawable/place_13.jpg in densityless folder [IconLocation]
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/drawable/place_14.jpg: Warning: Found bitmap drawable res/drawable/place_14.jpg in densityless folder [IconLocation]
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/drawable/place_2.jpg: Warning: Found bitmap drawable res/drawable/place_2.jpg in densityless folder [IconLocation]
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/drawable/place_3.jpg: Warning: Found bitmap drawable res/drawable/place_3.jpg in densityless folder [IconLocation]
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/drawable/place_4.jpg: Warning: Found bitmap drawable res/drawable/place_4.jpg in densityless folder [IconLocation]
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/drawable/place_5.jpg: Warning: Found bitmap drawable res/drawable/place_5.jpg in densityless folder [IconLocation]
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/drawable/place_6.jpg: Warning: Found bitmap drawable res/drawable/place_6.jpg in densityless folder [IconLocation]
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/drawable/place_7.jpg: Warning: Found bitmap drawable res/drawable/place_7.jpg in densityless folder [IconLocation]
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/drawable/place_8.jpg: Warning: Found bitmap drawable res/drawable/place_8.jpg in densityless folder [IconLocation]
+/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_my_city/app/src/main/res/drawable/place_9.jpg: Warning: Found bitmap drawable res/drawable/place_9.jpg in densityless folder [IconLocation]
+
+   Explanation for issues of type "IconLocation":
+   The res/drawable folder is intended for density-independent graphics such
+   as shapes defined in XML. For bitmaps, move it to drawable-mdpi and
+   consider providing higher and lower resolution versions in drawable-ldpi,
+   drawable-hdpi and drawable-xhdpi. If the icon really is density independent
+   (for example a solid color) you can place it in drawable-nodpi.
+
+   https://developer.android.com/guide/practices/screens_support.html
+
+0 errors, 37 warnings

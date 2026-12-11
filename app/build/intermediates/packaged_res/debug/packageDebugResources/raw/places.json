@@ -1,0 +1,123 @@
+[
+  {
+    "title": "Port 42. Ресторан с видом на Томь.",
+    "category": "Рестораны",
+    "address": "Притомская набережная, 7",
+    "description": "Ресторан у реки Томь. Подойдет для обеда с видом на реку и прогулки по набережной после встречи.",
+    "source": "https://visit-kemerovo.ru/poest",
+    "image": "https://static.tildacdn.com/tild6661-6233-4239-b963-323039383161/Port42.png"
+  },
+  {
+    "title": "Забой. Ресторан в шахтёрском стиле.",
+    "category": "Рестораны",
+    "address": "бульвар Строителей, 21",
+    "description": "Ресторан с шахтерским оформлением. Можно познакомиться с темой угольного Кузбасса через интерьер и кухню.",
+    "source": "https://visit-kemerovo.ru/poest",
+    "image": "https://static.tildacdn.com/tild3439-3264-4236-a264-613661373031/zaboi.png"
+  },
+  {
+    "title": "Мюнхен",
+    "category": "Рестораны",
+    "address": "Ленинградский проспект, 28/1",
+    "description": "Ресторан для встречи за общим столом. Выбран как вариант отдыха в компании.",
+    "source": "https://visit-kemerovo.ru/poest",
+    "image": "https://static.tildacdn.com/tild3265-3633-4333-b434-626462376463/1.png"
+  },
+  {
+    "title": "Парк Ангелов",
+    "category": "Парки",
+    "address": "Кемерово",
+    "description": "Мемориальный парк на месте трагедии в «Зимней вишне». Подходит для спокойной прогулки и сохранения памяти.",
+    "source": "https://visit-kemerovo.ru/hist",
+    "image": "https://static.tildacdn.com/tild6666-3036-4531-a236-656435663161/_.jpg"
+  },
+  {
+    "title": "Парк Антошка",
+    "category": "Парки",
+    "address": "Кемерово",
+    "description": "Семейный парк у реки Искитимки. Можно погулять вдоль воды и продолжить маршрут к парку Жукова.",
+    "source": "https://visit-kemerovo.ru/hist",
+    "image": "https://static.tildacdn.com/tild6662-3035-4630-b033-663963636435/gorodskoj-park-semej.jpeg"
+  },
+  {
+    "title": "Парк Чудес",
+    "category": "Парки",
+    "address": "Кемерово",
+    "description": "Старейший городской парк на берегу Томи. Место для прогулок и семейного отдыха.",
+    "source": "https://visit-kemerovo.ru/hist",
+    "image": "https://static.tildacdn.com/tild6639-6534-4863-a265-326265663534/_.jpg"
+  },
+  {
+    "title": "Traveler's Coffee",
+    "category": "Кофейни",
+    "address": "50 лет Октября, 26",
+    "description": "Кофейня на улице 50 лет Октября. Подходит для встречи за кофе. На фотографии показан напиток сети.",
+    "source": "https://firstmagazin.ru/kemerovo/kofejni",
+    "image": "https://img04.rl0.ru/afisha/1064x1064i/www.afisha.ru/uploads/images/3/bc/3bcac566a5684895b7d1b56fe40a6e40.jpg"
+  },
+  {
+    "title": "Lemyr",
+    "category": "Кофейни",
+    "address": "Весенняя, 2",
+    "description": "Кофейня для встречи за кофе. Информация взята из справочника Афиша.",
+    "source": "https://www.afisha.ru/kemerovo/restaurant/lemyr-39402/",
+    "image": "https://img01.rl0.ru/afisha/1064x1064i/www.afisha.ru/uploads/images/9/d5/9d54bc1e07b043779cef28a139c08332.jpg"
+  },
+  {
+    "title": "Surf Coffee x People",
+    "category": "Кофейни",
+    "address": "Демьяна Бедного, 6",
+    "description": "Кофейня для встречи за кофе. Информация взята из справочника Афиша.",
+    "source": "https://www.surfcoffee.ru/people",
+    "image": "https://static.tildacdn.com/tild3730-3165-4061-b739-333564383930/DSCF6597.JPG"
+  },
+  {
+    "title": "Космос",
+    "category": "Кинотеатры",
+    "address": "50 лет Октября, 28",
+    "description": "Кинотеатр: место для просмотра фильмов. Расписание уточняйте в источнике.",
+    "source": "https://www.afisha.ru/kemerovo/cinema/kosmos-4114/",
+    "image": "https://img06.rl0.ru/afisha/e1200x630q85iw10cc/s5.afisha.ru/ms/aZR7EIZK-jqjmBUS3D_Oc5ZRoJl_aEc616S_UseSgJc.jpg"
+  },
+  {
+    "title": "Юбилейный",
+    "category": "Кинотеатры",
+    "address": "проспект Ленина, 91",
+    "description": "Кинотеатр с несколькими залами. Выбран для просмотра кино и встречи с друзьями. Фотография интерьера опубликована проектировщиком кинотеатра.",
+    "source": "https://amtrus.ru/portfolio/kinoteatr-yubileynyy/",
+    "image": "https://amtrus.ru/upload/resize_cache/ram.watermark/fa1/e9c/965/1495/3z13kyz7f1fd1kzr2wb13sjkfdiu8rup.jpg",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "title": "Кузбасскино",
+    "category": "Кинотеатры",
+    "address": "Советский проспект, 4",
+    "description": "Культурная организация с кинопоказами. На фотографии показано историческое здание из раздела об истории Кузбасскино. Актуальную афишу смотрите в источнике.",
+    "source": "https://kuzbasskino.ru/",
+    "image": "https://kuzbasskino.ru/upload/medialibrary/7ab/ek6cuxrb59yb44thz1pzcu2abkb3jzqf.jpeg"
+  },
+  {
+    "title": "Лапландия",
+    "category": "Торговые центры",
+    "address": "Октябрьский проспект, 34",
+    "description": "Торговый центр для покупок и семейного досуга. На изображении представлен фирменный материал центра. Состав магазинов уточняйте на сайте.",
+    "source": "https://laplandiya-mall.ru/",
+    "image": "https://laplandiya-mall.ru/bitrix/templates/june/images/og-img.jpg"
+  },
+  {
+    "title": "Променад-1",
+    "category": "Торговые центры",
+    "address": "проспект Ленина, 90/1",
+    "description": "Торговый центр: магазины и возможности для отдыха. Состав арендаторов уточняйте на сайте.",
+    "source": "https://kem.brekom.ru/centers/trade/8",
+    "image": "http://domstor.ru/userfiles/centers/promenade1/01.jpg"
+  },
+  {
+    "title": "Летосити",
+    "category": "Торговые центры",
+    "address": "Московский проспект, 19",
+    "description": "Торговый центр с магазинами и местами для отдыха. На фотографии показана торговая зона с официального сайта.",
+    "source": "https://letocity.ru/",
+    "image": "https://letocity.ru/wp-content/uploads/2024/11/магазины-5.webp"
+  }
+]
